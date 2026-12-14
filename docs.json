@@ -25,6 +25,16 @@
           "Welcome",
           "Changelog",
           {
+            "group": "REV-029 Exact Changes",
+            "pages": [
+              "rev-029-changes",
+              "rev-029-changes/combat-and-advancement",
+              "rev-029-changes/talents-and-uniques",
+              "rev-029-changes/clans-and-jutsu",
+              "rev-029-changes/equipment"
+            ]
+          },
+          {
             "group": "REV-028 Exact Changes",
             "pages": [
               "rev-028-changes",
@@ -40,31 +50,6 @@
               "rev-027-changes/index-and-credits"
             ]
           },
-          {
-            "group": "REV-026 Exact Changes",
-            "pages": [
-              "rev-026-changes",
-              "rev-026-changes/combat-and-wounds",
-              "rev-026-changes/character-and-advancement",
-              "rev-026-changes/clans-and-provinces",
-              "rev-026-changes/jutsu",
-              "rev-026-changes/equipment-and-dwellings",
-              "rev-026-changes/summoning",
-              "rev-026-changes/welcome"
-            ]
-          },
-          {
-            "group": "REV-025 Exact Changes",
-            "pages": [
-              "rev-025-changes",
-              "rev-025-changes/combat-and-wounds",
-              "rev-025-changes/character-and-advancement",
-              "rev-025-changes/clans-and-provinces",
-              "rev-025-changes/jutsu",
-              "rev-025-changes/equipment-and-dwellings",
-              "rev-025-changes/index-and-credits"
-            ]
-          },
           "index-of-lists",
           "Credits"
         ]
@@ -77,7 +62,7 @@
             "pages": [
               "Creation/untitled-page",
               "Creation/character-creation",
-              "Creation/untitled-page-2",
+              "Creation/attributes",
               "Creation/untitled-page-3",
               "Creation/abilities"
             ]
@@ -213,6 +198,10 @@
   },
   "description": "The Guide for the Shinobi",
   "redirects": [
+    {
+      "source": "/Creation/untitled-page-2",
+      "destination": "/Creation/attributes"
+    },
     {
       "source": "/Field Equipment/untitled-page-4",
       "destination": "/Field Equipment/poison"
